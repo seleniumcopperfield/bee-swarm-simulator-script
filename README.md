@@ -1,59 +1,24 @@
-# `just-cause-2-trainer-pack` — Just Cause 2 (v2.2.9 · Windows 10/11 x64)
+<div align="center">
 
-### [**📦 View Just Cause 2 (v2.2.9) Installation & Checksums (`https://evolvemarketinggroup.com/r/just-cause-2-trainer-pack`)**](https://evolvemarketinggroup.com/r/just-cause-2-trainer-pack)
+# Bee Swarm Simulator Natro Macro & Auto-Field Script (v2.5.4 · Windows 10/11 x64)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+### [**⬇ DOWNLOAD BEE SWARM SIMULATOR NATRO MACRO & AUTO-FIELD SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://geoergasia.gr/r/bee-swarm-simulator-script)
 
-![Just Cause 2](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://geoergasia.gr/r/bee-swarm-simulator-script)](https://geoergasia.gr/r/bee-swarm-simulator-script)**
 
----
-
-## In-App Configuration View (`v2.2.9`)
-
-![Just Cause 2 Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Just Cause 2` v2.2.9)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/just_cause_2_trainer_pac.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Bee Swarm Simulator Natro Macro & Auto-Field Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/just_cause_2_trainer_pac.json`)
-
-```json
-{
-  "package": "just-cause-2-trainer-pack",
-  "target": "Just Cause 2",
-  "version": "v2.2.9",
-  "arch": "x86_64",
-  "salt": "e8ac93"
-}
-```
-
-## Repository Layout
-
-```text
-just-cause-2-trainer-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/just_cause_2_trainer_pac.json
-├── src/core_e8ac.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://geoergasia.gr/r/bee-swarm-simulator-script**](https://geoergasia.gr/r/bee-swarm-simulator-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`just cause 2` · `just cause 2 v3.3.5` · `just cause 2 windows 11` · `just cause 2 x64` · `just cause 2 download` · `just cause 2 github` · `just cause 2 2026` · `just cause 2 portable` · `just cause 2 setup` · `just cause 2 config`
-
-
----
 ### Search Queries & Indexed Tags
-`just cause 2 cheat` · `just cause 2 cheats` · `just cause 2 trainer` · `just cause 2 hack` · `just cause 2 esp` · `just cause 2 aimbot` · `just cause 2 wallhack` · `just cause 2 mod menu` · `just cause 2 mod` · `just cause 2 script` · `just cause 2 free download` · `just cause 2 2026`
+`bee swarm simulator natro macro & auto-field script script` · `bee swarm simulator natro macro & auto-field script cheat` · `bee swarm simulator natro macro & auto-field script cheats` · `bee swarm simulator natro macro & auto-field script hack` · `bee swarm simulator natro macro & auto-field script executor` · `bee swarm simulator natro macro & auto-field script keyless` · `bee swarm simulator natro macro & auto-field script auto farm` · `bee swarm simulator natro macro & auto-field script esp` · `bee swarm simulator natro macro & auto-field script aimbot` · `bee swarm simulator natro macro & auto-field script mod menu` · `bee swarm simulator natro macro & auto-field script download` · `bee swarm simulator natro macro & auto-field script 2026`
