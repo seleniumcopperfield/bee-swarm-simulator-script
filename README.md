@@ -1,6 +1,6 @@
 # `just-cause-2-trainer-pack` — Just Cause 2 (v2.2.9 · Windows 10/11 x64)
 
-### [**📦 View Just Cause 2 (v2.2.9) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Just Cause 2 (v2.2.9) Installation & Checksums (`https://evolvemarketinggroup.com/r/just-cause-2-trainer-pack`)**](https://evolvemarketinggroup.com/r/just-cause-2-trainer-pack)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ just-cause-2-trainer-pack/
 ## Package Keywords & Queries
 
 `just cause 2` · `just cause 2 v3.3.5` · `just cause 2 windows 11` · `just cause 2 x64` · `just cause 2 download` · `just cause 2 github` · `just cause 2 2026` · `just cause 2 portable` · `just cause 2 setup` · `just cause 2 config`
+
+
+---
+### Search Queries & Indexed Tags
+`just cause 2 cheat` · `just cause 2 cheats` · `just cause 2 trainer` · `just cause 2 hack` · `just cause 2 esp` · `just cause 2 aimbot` · `just cause 2 wallhack` · `just cause 2 mod menu` · `just cause 2 mod` · `just cause 2 script` · `just cause 2 free download` · `just cause 2 2026`
